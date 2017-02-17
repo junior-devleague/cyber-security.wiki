@@ -1,1 +1,1 @@
-[[Code of Conduct|code-of-conduct]]
+* [[Code of Conduct|code-of-conduct]]
