@@ -1,1 +1,2 @@
-Code of Conduct
+Jr. DevLeague Ethical Hacker Code of Conduct
+
