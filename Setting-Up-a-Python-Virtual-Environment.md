@@ -33,7 +33,7 @@ To activate a virtual environment you must be in the project directory and run t
 
 [[images/venvactivate.png|alt=virtualenv activate]]
 
-*NOTE: * You can now install any packages with `pip` and all packages will not be installed at the system level but in your project's `venv/bin` directory!! Woot woot!!
+*NOTE:* You can now install any packages with `pip` and all packages will not be installed at the system level but in your project's `venv/bin` directory!! Woot woot!!
 
 
 The last thing you will need is to be able to `deactivate` or turn off the virtual environment and return to using the system level version of Python and it's modules.
@@ -42,4 +42,6 @@ To deactivate your virtual environment simply run the following command:
 
   - `deactivate`
 
-*FINALMENTE:* You now have a virtual environment you can turn on and off at any time!! Woooot woooot!! :tada:
+*FINALMENTE:* You now have a virtual environment you can turn on and off at any time!! 
+
+Woooot woooot!! :tada:
