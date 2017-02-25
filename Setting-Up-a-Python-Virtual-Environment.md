@@ -14,3 +14,10 @@ You should see something similar to the screenshot below if everything went well
 
 [[images/virtualenv.png|alt=virtualenv]]
 
+
+To create a virtual environment with a specific version of Python, use one of the following commands:
+
+  - `virtualenv -p /usr/bin/python2.7 venv`
+  - `virtualenv -p /usr/bin/python3 venv`
+
+NOTE: That version of Python _must_ be installed in the path specified and can be other versions as well
