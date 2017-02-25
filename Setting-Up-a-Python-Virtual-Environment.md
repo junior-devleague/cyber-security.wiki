@@ -12,4 +12,5 @@ To create a virtual environment, take the following steps:
 
 You should see something similar to the screenshot below if everything went well.
 
+[[images/virtualenv.png|alt=virtualenv]]
 
