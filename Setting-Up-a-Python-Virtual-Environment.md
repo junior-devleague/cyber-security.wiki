@@ -8,7 +8,7 @@ To install `virtualenv` run the following command at your command line prompt:
 To create a virtual environment, take the following steps:
   - `mkdir project`
   - `cd project`
-  - `virtualenv venv` #"venv" can be any name you want
+  - `virtualenv venv`
 
 You should see something similar to the screenshot below if everything went well.
 
@@ -23,3 +23,12 @@ To create a virtual environment with a specific version of Python, use one of th
 [[images/virtualenv3.png|alt=virtualenv python 3]]
 
 NOTE: That version of Python _must_ be installed in the path specified and can be other versions as well
+
+The final step is to *activate* the virtual environment so that any `python/pip` commands you run will use the proper version(or interpreter) of Python.
+
+To activate a virtual environment you must be in the project directory and run the following command:
+
+  - `source venv/bin/activate`
+
+
+[[images/venvactivate.png|alt=virtualenv activate]]
