@@ -32,3 +32,5 @@ To activate a virtual environment you must be in the project directory and run t
 
 
 [[images/venvactivate.png|alt=virtualenv activate]]
+
+*FINALMENTE: * You can now install any packages with `pip` and all packages will not be installed at the system level but in your project's `venv/bin` directory!! Woot woot!!
