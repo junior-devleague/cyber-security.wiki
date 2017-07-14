@@ -26,7 +26,7 @@ Resources
 
 * Hacking Games
   * [The-Hacker-Game](http://www.addictinggames.com/puzzle-games/the-hacker-game.jsp) Beginner
-  * [OvertheWire](http://overthewire.org/wargames/bandit/bandit3.html) Intermediate-Hard
+  * [OvertheWire](http://overthewire.org/wargames/bandit/) Intermediate-Hard
   * [Cyber Games](https://adam.shostack.org/games.html)
   * [Hack-This-Site](https://www.hackthissite.org/) Intermediate-Hard
 
