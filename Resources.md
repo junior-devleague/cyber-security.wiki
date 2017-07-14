@@ -21,6 +21,13 @@ Resources
 * SQL Injection
   * [SQL Injection Demo](http://sqlzoo.net/hack/)
 
+* SSL Stripping
+  * [SSL Repo](https://github.com/brav0hax/easy-creds)
+  * [Guide](https://avicoder.me/2016/02/22/SSLstrip-for-newbies/)
+
+* Python Hacking
+  * [Writing Security Tools With Python](http://sqlzoo.net/hack/)
+
 * Linux with whonix
   * [Setup Guide](https://scottlinux.com/2015/09/01/use-kali-linux-through-tor-with-whonix-gateway/)
 
